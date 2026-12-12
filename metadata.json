@@ -1,0 +1,6 @@
+{
+  "name": "Ultron",
+  "description": "Autonomous tactical AI command assistant inspired by Ultron, featuring streaming neural directives, strategic analysis, and multimodal diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
